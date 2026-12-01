@@ -1,4 +1,8 @@
 {
+  "2027": [
+    "StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs",
+    "Efficient Generative Video Compression with Causal Latent Modeling"
+  ],
   "2026": [
     "Image Quality Assessment for Machine-oriented Communication",
     "Dual-Representation Image Compression at Ultra-Low Bitrates via Explicit Semantics and Implicit Textures",
