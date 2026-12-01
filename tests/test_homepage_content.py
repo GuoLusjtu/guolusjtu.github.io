@@ -107,7 +107,7 @@ LINKEDIN_LIST_ITEM = (
     '                            </li>'
 )
 HOMEPAGE_CANONICAL_SHA256 = (
-    "ed0c5cb3e6ea12e95f93b4ad52c59f0a622942c741212ad1daa2c8a863fb94ec"
+    "26c9e70bc78ab22ede5cfacf10a210c8e1bbc47b1970d1ac878c91166970154c"
 )
 RETAINED_HTML_PATHS = (
     "404.html",
@@ -132,7 +132,7 @@ REMOVED_PATHS = (
     "files/citations/infocom18.bib",
 )
 PUBLICATIONS_SECTION_CANONICAL_SHA256 = (
-    "62237d895110205cbb53e47f3a41fb162091581eb101d8a49349ebc77ec84644"
+    "d8496bd592449f434b85b3a90a0a5205057a251d54d4923eed99a919d20eb196"
 )
 PROJECT_TITLES = (
     "Learning to Cooperate",
